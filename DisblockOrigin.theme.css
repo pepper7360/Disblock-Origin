@@ -410,6 +410,10 @@ div[id*="popout_"]:has(div[class*="imgWrapper__"] img[src^="https://cdn.discorda
   &>div[class^=wrapper]:has(div[class^=treatment]) {
     display: none;
   }
+
+  &>div[class^=wrapper]:has(img[class^=gameTile__]) {
+    display: none;
+  }
 }
 
 /* ------------------ */
