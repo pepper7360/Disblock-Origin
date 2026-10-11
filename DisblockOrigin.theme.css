@@ -410,6 +410,10 @@ div[id*="popout_"]:has(div[class*="imgWrapper__"] img[src^="https://cdn.discorda
   &> div:has(div[class^="ctas"]) { display: none; }
 }
 
+div[class^=nowPlayingColumn] div[aria-haspopup="menu"] div[class^="body"] > div[class^=wrapper]:has(div[class^=gameTile]) {
+  display: none;
+}
+
 /* ------------------ */
 /* General annoyances */
 /* ------------------ */
