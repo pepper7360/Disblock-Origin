@@ -418,6 +418,17 @@ div[id*="popout_"]:has(div[class*="imgWrapper__"] img[src^="https://cdn.discorda
   &> div:has(div[class^="ctas"]) { display: none; }
 }
 
+/* Orbs (virtual currency) */
+
+/* Orbs counter in profile popout */
+section + div[class^=menus] div[class*="menuOverlay_"]:first-child li[class^=menuItem] {
+  /* The separator for the button */
+  &:has(+li>div>div>div[class*=orbUserStatusMenuIconWrapper]):after { display: none; }
+
+  /* The counter itself */
+  &:last-child:has(>div>div>div[class*=orbUserStatusMenuIconWrapper]) { display: none; }
+}
+
 /* ------------------ */
 /* General annoyances */
 /* ------------------ */
