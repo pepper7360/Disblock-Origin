@@ -36,6 +36,7 @@
   --bool-show-profile-banner: true;                  /* Show profile banner */
   --bool-show-profile-modal-background-banner: true; /* Show profile modal background banner */
   --display-voice-status: unset;                     /* Prevent popups related to voice room status */
+  --bool-hide-available-quests: true;                /* Hide the entire contents of the Quests tab (which opens by default) */
 
   --bool-settings-payment-section: true;             /* Settings menu toggle ENTIRE PAYMENT SECTION */
   --display-settings-nitro-tab: none;                /* Settings menu Nitro tab */
@@ -417,6 +418,28 @@ div[class^=nowPlayingColumn] div[aria-haspopup="menu"] div[class^="body"] {
   &> section:not(:last-child) { border-bottom: none; }
   &> div:has(div[class^="ctas"]) { display: none; }
   &> div[class^=wrapper]:has(div[class^=gameTile]) { display: none; }
+}
+
+/* Huge ad in the Quests list (at time of writing: GTA 6) */
+div[class^=heroWrapper]:has(>div[data-testid="quest-home-hero-banner"]) { display: none; }
+
+/* Hide the entire Quests container. This is on by default, as Discord changed the app landing page to Quests. Otherwise everyone is blasted with ads */
+@container style(--bool-hide-available-quests: true) or style(--bool-hide-available-quests: 1) {
+  div[class^=scroller]:has(section>div[class^=content]>div[class^=heroWrapper]>div[data-testid="quest-home-hero-banner"]) {
+    /* The whole page content here */
+    section>div[class^=content] {display: none; }
+
+    /* Add a notice so it's not just empty */
+    &:before {
+      content: "Quest (ads) hidden by Disblock Origin.";
+      font-size: xx-large;
+      padding: var(--space-16);
+      color: var(--text-muted);
+    }
+
+    /* Nitro-branding background gradient */
+    &>div[class^=gradient] { display: none; }
+  }
 }
 
 /* Orbs (virtual currency) */
