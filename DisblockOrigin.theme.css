@@ -112,16 +112,14 @@ div[data-nav-anchor-key="chat_favorites_toggle"] { display: var(--display-nitro-
 /* Hide the favorites context menu button items */
 div[role="group"]:has(
   #channel-context-favorite-channel,
-  #user-context-favorite-channel,
   #gdm-context-favorite-channel
-) {
+), #user-context-favorite-channel {
   display: var(--display-nitro-features);
 }
 
 /* Hide the separator before favorite context menu items */
 [class^="separator_"]:has(
   + div[role="group"] #channel-context-favorite-channel,
-  + div[role="group"] #user-context-favorite-channel,
   + div[role="group"] #gdm-context-favorite-channel
 ) {
   display: var(--display-nitro-features);
