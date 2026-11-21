@@ -588,7 +588,7 @@ li[role="listitem"] ~ div[class^="container"]:has(div[class^="iconContainer"]) {
 /* Hide clan tags next to the usernames */
 span[class*="clanTag_"] { display: var(--display-clan-tags, inline-flex); } /* member list, DMs list */
 span[class*="clanTagChiplet_"] { display: var(--display-clan-tags, inline); } /* chat messages */
-span[class*="guildTagPill_"] { display: var(--display-clan-tags, block); } /* profile */
+span[class*="guildTagPill_"] { display: var(--display-clan-tags, inline-flex); } /* profile modal, popout profile */
 
 /* Server tag row in the server dropdown */
 @container style(--display-clan-tags: none) {
