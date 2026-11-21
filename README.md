@@ -36,8 +36,8 @@ discussion).
 ### Checking
 
 To see whether Disblock Origin is properly installed, check for the logo at the
-bottom of the settings sidebar next to Discord's social logos, you should see a
-Disblock Origin logo to let you know it's working.
+bottom of the settings sidebar. You should see a Disblock Origin logo to let you
+know it's working.
 
 ![A screenshot of the behavior described above](assets/install-example.png)
 
