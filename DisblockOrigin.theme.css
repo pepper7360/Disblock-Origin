@@ -51,10 +51,10 @@
 /* ------------------ */
 
 /* Voice chat custom entrance sound */
-div[data-nav-anchor-key="entrance_sounds_setting"] { display: var(--nitro-features) }
+div[data-nav-anchor-key="entrance_sounds_setting"] { display: var(--display-nitro-features) }
 
 /* Shop This Look */
-div#user-profile-overflow-menu-shop-this-look { display: var(--nitro-features, flex) }
+div#user-profile-overflow-menu-shop-this-look { display: var(--display-nitro-features, flex) }
 
 /* Profile frame */
 div[class^=profileFrameContainer_] { display: var(--display-frame-border); }
